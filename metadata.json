@@ -1,0 +1,6 @@
+{
+  "name": "Vibrant Hearth",
+  "description": "A curated food guide and dining assistant for restaurants near Jeonghwa Arts University Daehangno Campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
